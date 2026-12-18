@@ -22,7 +22,7 @@
 ---
 
 ## Live Links & Demo
-- **Loom Walkthrough (5–10 min):** [https://www.loom.com/share/<your-video-id> *(Add Loom URL)](https://www.loom.com/share/25c089af36a1475d83a44936bbdaa5bf)*
+- **Loom Walkthrough (5–10 min):** [Loom URL](https://www.loom.com/share/25c089af36a1475d83a44936bbdaa5bf)*
 
 ---
 
