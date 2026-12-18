@@ -1,5 +1,8 @@
 import math
 import requests
+from django.conf import settings
+
+api_key = settings.WEATHER_API_KEY
 
 OSRM_URL = "https://router.project-osrm.org/route/v1/driving"
 

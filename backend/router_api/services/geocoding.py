@@ -1,4 +1,7 @@
 import requests
+from django.conf import settings
+
+api_key = settings.WEATHER_API_KEY
 
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 HEADERS = {"User-Agent": "WeatherAwareTruckRouter/1.0"}

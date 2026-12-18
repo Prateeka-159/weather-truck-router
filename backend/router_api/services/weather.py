@@ -1,5 +1,8 @@
 from datetime import datetime, timezone
 import requests
+from django.conf import settings
+
+api_key = settings.WEATHER_API_KEY
 
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
 
