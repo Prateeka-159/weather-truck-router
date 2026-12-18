@@ -22,9 +22,7 @@
 ---
 
 ## Live Links & Demo
-- **Deployed Frontend:** https://<your-frontend-url> *(Add Vercel/Netlify URL)*
-- **Deployed Backend API:** https://<your-backend-url>/api/health/ *(Add Render/Railway URL)*
-- **Loom Walkthrough (5–10 min):** https://www.loom.com/share/<your-video-id> *(Add Loom URL)*
+- **Loom Walkthrough (5–10 min):** [https://www.loom.com/share/<your-video-id> *(Add Loom URL)](https://www.loom.com/share/25c089af36a1475d83a44936bbdaa5bf)*
 
 ---
 
@@ -271,4 +269,3 @@ Response Highlights:
 ## Author
 Built by **Prateeka Eswaramoorthi**
 - GitHub: https://github.com/Prateeka-159
-- LinkedIn: https://linkedin.com/in/prateeka-eswaramoorthi-993184332
